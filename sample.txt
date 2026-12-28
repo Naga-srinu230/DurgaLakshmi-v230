@@ -1,0 +1,9 @@
+pipeline:
+stages:
+	steps:
+	step1:
+stage(Build):
+stage(Deploye):
+stage(test):
+stage(release):
+
